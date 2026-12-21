@@ -1,0 +1,11 @@
+# nimbuscore-dev80 local ignores (61a21c)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.mypy_cache/
